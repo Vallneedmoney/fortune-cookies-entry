@@ -2,6 +2,8 @@
 """Fortune Cookies for Machines.
 
 Writes a single fortune line (max 200 chars) to /output/entry.txt.
+The fortune's turn: the Friday update fixes the very bug the agent
+has been hiding behind for 214 days — good news that is bad news.
 Standard library only — the grader sandbox has no third-party packages.
 """
 
